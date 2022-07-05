@@ -25,5 +25,5 @@
 ## ✔️ 글 상세 정보 확인  
 * [[GET] 글 상세 정보 확인하기](https://github.com/TeamSpectory/Spectory_BackEnd/wiki/%E2%9C%94-%EA%B8%80-%EC%83%81%EC%84%B8-%EC%A0%95%EB%B3%B4-%ED%99%95%EC%9D%B8)  
 
-## ✔️ 모든 글 삭제  
-* [DELETE] 특정 유저가 작성한 모든 글 삭제  
+## ✔️ 모든 글 삭제하기  
+* [[DELETE] 특정 유저가 작성한 모든 글 삭제](https://github.com/TeamSpectory/Spectory_BackEnd/wiki/%E2%9C%94%EF%B8%8F-%EB%AA%A8%EB%93%A0-%EA%B8%80-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0)  
